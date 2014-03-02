@@ -18,5 +18,5 @@ The course is broken down into sections, based around these questions, and modul
 
 ## Textbooks
 There are no required texts for this course, however, there are several books that are recommended for background reading (more will likely be added to this list as the course progresses)
-R for Medicine and Biology practical guide to using the R statistics package with biology and healthcare data
-Introducing Cheminformatics - eBook overview of the field of cheminformatics, in PDF and Kindle format
+* R for Medicine and Biology practical guide to using the R statistics package with biology and healthcare data
+* Introducing Cheminformatics - eBook overview of the field of cheminformatics, in PDF and Kindle format
